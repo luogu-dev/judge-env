@@ -52,7 +52,7 @@
 		envPkgs = lib.mapAttrs createEnv (with pkgs; {
 			nul = [];
 			checker = [ljudge-checker];
-			text = [gnutar gzip];
+			text = [unzip];
 			gcc = [luogu-gcc];
 			gcc-930 = [luogu-gcc930];
 			rustc = [rust-bin.stable.latest.minimal luogu-gcc];

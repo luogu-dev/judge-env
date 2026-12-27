@@ -1,9 +1,9 @@
 self: super: with super; {
 	testlib = runCommandLocal "testlib" {
-		version = "0.9.45";
+		version = "0.9.52";
 		headerFile = fetchurl {
-			url = "https://github.com/MikeMirzayanov/testlib/raw/2d20123984e9479b8a56ebe0d6a51e23ad7c35b3/testlib.h";
-			sha256 = "sha256-uzI+PIkoUhSWYHbg0j1aKVxfYSbaf/GYwSdt25XssaA=";
+			url = "https://github.com/MikeMirzayanov/testlib/raw/e92ed23af9cae7a480733dbeaa12556aac4de633/testlib.h";
+			sha256 = "sha256-4A7LDCHAYHMtzSL94u2SvrnNxcIEuIdTSw68W5I6bF0=";
 		};
 	} ''
 		set -e
